@@ -1,0 +1,91 @@
+// HOTPOT GP 麻辣大奖赛 (v3 True 3D) — Master Manifest & Quantified Depth Registry
+// Hook: "Every drift cools your kart in the broth — stay in the red soup too long and you boil over."
+
+export const RACE_MODES = [
+  {
+    id: 'grand-prix',
+    nameZh: '大奖赛',
+    nameEn: 'Grand Prix',
+    short: 'GP',
+    desc: '8-track championship · 12 racers · points table',
+    accent: '#ffd54f',
+  },
+  {
+    id: 'time-trial',
+    nameZh: '计时赛',
+    nameEn: 'Time Trial',
+    short: 'TT',
+    desc: 'Solo hot-lap attack vs par time & 48 corners',
+    accent: '#38bdf8',
+  },
+  {
+    id: 'boil-battle',
+    nameZh: '爆缸乱斗',
+    nameEn: 'Boil-Over Battle',
+    short: 'BOIL',
+    desc: '3-life thermal survival · boil over = lose a life',
+    accent: '#ff4f4f',
+  },
+];
+
+export const GAME_MANIFEST = {
+  id: 'hotpot-gp',
+  title: 'HOTPOT GP 麻辣大奖赛',
+  subtitle: 'True 3D Chongqing Hotpot Kart Championship',
+  hook: 'Every drift cools your kart in the broth — stay in the red soup too long and you boil over.',
+  hookZh: '每次飘移都在汤中降温——在红汤待太久就会爆缸！',
+  version: '3.0.0',
+  counts: {
+    racers: 12,
+    tracks: 8,
+    directions: 2,
+    circuitVariants: 16,
+    items: 36,
+    medals: 27,
+    karts: 16,
+    heatLevels: 4,
+    modes: 3,
+    namedCorners: 48,
+    shortcuts: 16,
+  },
+  race: {
+    laps: 3,
+    fixedDt: 1 / 60,
+    countdownSeconds: 3.0,
+    maxRacerSpeed: 420,
+    baseAccel: 340,
+    baseDrag: 1.35,
+    offTrackDrag: 2.8,
+    itemRespawnTime: 5.2,
+    boilBattleLives: 3,
+    boilBattleDuration: 90.0,
+    pointsTable: [25, 20, 16, 13, 10, 8, 6, 5, 4, 3, 2, 1],
+  },
+  palette: {
+    tableWood: '#f5dec2',
+    tablePattern: '#eccaa3',
+    potBronze: '#d49a3a',
+    potBronzeDark: '#8f5d16',
+    potRimHighlight: '#ffe599',
+    redSoupDeep: '#d9261c',
+    redSoupMid: '#f24822',
+    redSoupBright: '#ff7a29',
+    clearSoupDeep: '#f7e9c4',
+    clearSoupMid: '#fff6dc',
+    clearSoupBright: '#ffffff',
+    neutralBroth: '#f5c26b',
+    accentGold: '#ffca28',
+    accentJade: '#1ec79a',
+    accentCoral: '#ff4f4f',
+    inkDark: '#26140c',
+  },
+};
+
+export const CONTROLS_SUMMARY = [
+  { keys: 'W / A / S / D  or  Arrow Keys', action: 'Drive & Steer' },
+  { keys: 'Shift  or  Space', action: 'Drift (Cools Kart + Mini-Turbo)' },
+  { keys: 'E / F / X / Enter', action: 'Use Held Item' },
+  { keys: 'P / Esc', action: 'Pause / Resume' },
+  { keys: 'R', action: 'Restart Race' },
+  { keys: 'M', action: 'Toggle Synth Audio' },
+];
